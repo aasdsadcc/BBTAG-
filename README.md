@@ -1,3 +1,4 @@
+虽然单独打补丁后也可以和原版游戏进行联机，但是为了防止出现数据不同步的情况，请还是双方都打补丁后进行游戏，谢谢
 # BBTAG-
 优化卡同步，优化卡上传，优化对战掉线，优化数据不同步
 修复几乎所有的steam联机问题
@@ -14,6 +15,7 @@
 启动器的面板左边中国服务器的中继服务器P2P连接，右边则为正常的steam国际中继服务器P2P连接，通常除中国外的玩家请用右边的游玩即可
 以上即是所有修复的内容，最后想说的是补丁可能会报毒，但中国的火绒杀毒软件是没检测到问题的，谢谢
 
+While it is possible to connect with the vanilla game after applying the patch on only one side, **to avoid data desync, both players should install the patch before playing**. Thank you
 # BBTAG-
 
 Optimized sync freeze, upload freeze, battle disconnections, and data desync issues
